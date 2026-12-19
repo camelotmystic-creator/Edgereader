@@ -1,0 +1,13 @@
+BUILD APK BẰNG GITHUB (không cần Android Studio)
+
+1. Vào github.com, đăng ký tài khoản miễn phí.
+2. Bấm dấu "+" > New repository. Đặt tên (vd: EdgeReader), chọn Public, bấm Create.
+3. Bấm "uploading an existing file". Giải nén file zip, rồi kéo TOÀN BỘ nội dung
+   bên trong thư mục EdgeReader (gồm cả thư mục ẩn .github) vào trang web. Bấm Commit changes.
+   Nếu thiếu thư mục .github: bấm Add file > Create new file, gõ tên
+   .github/workflows/build.yml rồi dán nội dung file build.yml vào.
+4. Vào tab Actions > "Build APK". Đợi khoảng 5-10 phút đến khi có dấu tích xanh.
+   (Nếu báo đỏ, mở lần chạy đó, copy phần lỗi gửi cho Claude để sửa.)
+5. Mở lần chạy thành công, kéo xuống mục Artifacts, tải "EdgeReader-apk",
+   giải nén được app-debug.apk, chép vào điện thoại và cài (cho phép cài từ nguồn không xác định).
+6. Trên điện thoại: Cài đặt > Pin > Edge Reader > chọn "Không hạn chế" để đọc nền không bị tắt.
